@@ -37,6 +37,7 @@ DSA and LeetCode solutions in Java
 | ------- |
 | [0025-reverse-nodes-in-k-group](https://github.com/Naitik-gif05/Leetcode/tree/master/0025-reverse-nodes-in-k-group) |
 | [0430-flatten-a-multilevel-doubly-linked-list](https://github.com/Naitik-gif05/Leetcode/tree/master/0430-flatten-a-multilevel-doubly-linked-list) |
+| [0725-split-linked-list-in-parts](https://github.com/Naitik-gif05/Leetcode/tree/master/0725-split-linked-list-in-parts) |
 ## Depth-First Search
 |  |
 | ------- |
