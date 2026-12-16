@@ -6,6 +6,7 @@ DSA and LeetCode solutions in Java
 ## Two Pointers
 |  |
 | ------- |
+| [0061-rotate-list](https://github.com/Naitik-gif05/Leetcode/tree/master/0061-rotate-list) |
 | [0086-partition-list](https://github.com/Naitik-gif05/Leetcode/tree/master/0086-partition-list) |
 | [0142-linked-list-cycle-ii](https://github.com/Naitik-gif05/Leetcode/tree/master/0142-linked-list-cycle-ii) |
 | [0151-reverse-words-in-a-string](https://github.com/Naitik-gif05/Leetcode/tree/master/0151-reverse-words-in-a-string) |
@@ -40,6 +41,7 @@ DSA and LeetCode solutions in Java
 |  |
 | ------- |
 | [0025-reverse-nodes-in-k-group](https://github.com/Naitik-gif05/Leetcode/tree/master/0025-reverse-nodes-in-k-group) |
+| [0061-rotate-list](https://github.com/Naitik-gif05/Leetcode/tree/master/0061-rotate-list) |
 | [0086-partition-list](https://github.com/Naitik-gif05/Leetcode/tree/master/0086-partition-list) |
 | [0142-linked-list-cycle-ii](https://github.com/Naitik-gif05/Leetcode/tree/master/0142-linked-list-cycle-ii) |
 | [0430-flatten-a-multilevel-doubly-linked-list](https://github.com/Naitik-gif05/Leetcode/tree/master/0430-flatten-a-multilevel-doubly-linked-list) |
