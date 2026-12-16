@@ -29,6 +29,7 @@ DSA and LeetCode solutions in Java
 |  |
 | ------- |
 | [1910-remove-all-occurrences-of-a-substring](https://github.com/Naitik-gif05/Leetcode/tree/master/1910-remove-all-occurrences-of-a-substring) |
+| [2181-merge-nodes-in-between-zeros](https://github.com/Naitik-gif05/Leetcode/tree/master/2181-merge-nodes-in-between-zeros) |
 ## Hash Table
 |  |
 | ------- |
@@ -51,6 +52,7 @@ DSA and LeetCode solutions in Java
 | [0725-split-linked-list-in-parts](https://github.com/Naitik-gif05/Leetcode/tree/master/0725-split-linked-list-in-parts) |
 | [1721-swapping-nodes-in-a-linked-list](https://github.com/Naitik-gif05/Leetcode/tree/master/1721-swapping-nodes-in-a-linked-list) |
 | [2058-find-the-minimum-and-maximum-number-of-nodes-between-critical-points](https://github.com/Naitik-gif05/Leetcode/tree/master/2058-find-the-minimum-and-maximum-number-of-nodes-between-critical-points) |
+| [2181-merge-nodes-in-between-zeros](https://github.com/Naitik-gif05/Leetcode/tree/master/2181-merge-nodes-in-between-zeros) |
 ## Depth-First Search
 |  |
 | ------- |
