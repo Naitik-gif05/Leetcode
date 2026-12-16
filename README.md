@@ -6,6 +6,7 @@ DSA and LeetCode solutions in Java
 ## Two Pointers
 |  |
 | ------- |
+| [0019-remove-nth-node-from-end-of-list](https://github.com/Naitik-gif05/Leetcode/tree/master/0019-remove-nth-node-from-end-of-list) |
 | [0061-rotate-list](https://github.com/Naitik-gif05/Leetcode/tree/master/0061-rotate-list) |
 | [0086-partition-list](https://github.com/Naitik-gif05/Leetcode/tree/master/0086-partition-list) |
 | [0142-linked-list-cycle-ii](https://github.com/Naitik-gif05/Leetcode/tree/master/0142-linked-list-cycle-ii) |
@@ -43,6 +44,7 @@ DSA and LeetCode solutions in Java
 ## Linked List
 |  |
 | ------- |
+| [0019-remove-nth-node-from-end-of-list](https://github.com/Naitik-gif05/Leetcode/tree/master/0019-remove-nth-node-from-end-of-list) |
 | [0025-reverse-nodes-in-k-group](https://github.com/Naitik-gif05/Leetcode/tree/master/0025-reverse-nodes-in-k-group) |
 | [0061-rotate-list](https://github.com/Naitik-gif05/Leetcode/tree/master/0061-rotate-list) |
 | [0086-partition-list](https://github.com/Naitik-gif05/Leetcode/tree/master/0086-partition-list) |
