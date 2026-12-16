@@ -10,6 +10,7 @@ DSA and LeetCode solutions in Java
 | [0142-linked-list-cycle-ii](https://github.com/Naitik-gif05/Leetcode/tree/master/0142-linked-list-cycle-ii) |
 | [0151-reverse-words-in-a-string](https://github.com/Naitik-gif05/Leetcode/tree/master/0151-reverse-words-in-a-string) |
 | [0567-permutation-in-string](https://github.com/Naitik-gif05/Leetcode/tree/master/0567-permutation-in-string) |
+| [1721-swapping-nodes-in-a-linked-list](https://github.com/Naitik-gif05/Leetcode/tree/master/1721-swapping-nodes-in-a-linked-list) |
 ## String
 |  |
 | ------- |
@@ -43,6 +44,7 @@ DSA and LeetCode solutions in Java
 | [0142-linked-list-cycle-ii](https://github.com/Naitik-gif05/Leetcode/tree/master/0142-linked-list-cycle-ii) |
 | [0430-flatten-a-multilevel-doubly-linked-list](https://github.com/Naitik-gif05/Leetcode/tree/master/0430-flatten-a-multilevel-doubly-linked-list) |
 | [0725-split-linked-list-in-parts](https://github.com/Naitik-gif05/Leetcode/tree/master/0725-split-linked-list-in-parts) |
+| [1721-swapping-nodes-in-a-linked-list](https://github.com/Naitik-gif05/Leetcode/tree/master/1721-swapping-nodes-in-a-linked-list) |
 | [2058-find-the-minimum-and-maximum-number-of-nodes-between-critical-points](https://github.com/Naitik-gif05/Leetcode/tree/master/2058-find-the-minimum-and-maximum-number-of-nodes-between-critical-points) |
 ## Depth-First Search
 |  |
