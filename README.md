@@ -35,6 +35,7 @@ DSA and LeetCode solutions in Java
 ## Hash Table
 |  |
 | ------- |
+| [0138-copy-list-with-random-pointer](https://github.com/Naitik-gif05/Leetcode/tree/master/0138-copy-list-with-random-pointer) |
 | [0142-linked-list-cycle-ii](https://github.com/Naitik-gif05/Leetcode/tree/master/0142-linked-list-cycle-ii) |
 | [0160-intersection-of-two-linked-lists](https://github.com/Naitik-gif05/Leetcode/tree/master/0160-intersection-of-two-linked-lists) |
 | [0567-permutation-in-string](https://github.com/Naitik-gif05/Leetcode/tree/master/0567-permutation-in-string) |
@@ -50,6 +51,7 @@ DSA and LeetCode solutions in Java
 | [0061-rotate-list](https://github.com/Naitik-gif05/Leetcode/tree/master/0061-rotate-list) |
 | [0083-remove-duplicates-from-sorted-list](https://github.com/Naitik-gif05/Leetcode/tree/master/0083-remove-duplicates-from-sorted-list) |
 | [0086-partition-list](https://github.com/Naitik-gif05/Leetcode/tree/master/0086-partition-list) |
+| [0138-copy-list-with-random-pointer](https://github.com/Naitik-gif05/Leetcode/tree/master/0138-copy-list-with-random-pointer) |
 | [0142-linked-list-cycle-ii](https://github.com/Naitik-gif05/Leetcode/tree/master/0142-linked-list-cycle-ii) |
 | [0160-intersection-of-two-linked-lists](https://github.com/Naitik-gif05/Leetcode/tree/master/0160-intersection-of-two-linked-lists) |
 | [0328-odd-even-linked-list](https://github.com/Naitik-gif05/Leetcode/tree/master/0328-odd-even-linked-list) |
