@@ -26,6 +26,7 @@ DSA and LeetCode solutions in Java
 | ------- |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/Naitik-gif05/Leetcode/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 | [1910-remove-all-occurrences-of-a-substring](https://github.com/Naitik-gif05/Leetcode/tree/master/1910-remove-all-occurrences-of-a-substring) |
+| [2816-double-a-number-represented-as-a-linked-list](https://github.com/Naitik-gif05/Leetcode/tree/master/2816-double-a-number-represented-as-a-linked-list) |
 ## Simulation
 |  |
 | ------- |
@@ -57,6 +58,7 @@ DSA and LeetCode solutions in Java
 | [1721-swapping-nodes-in-a-linked-list](https://github.com/Naitik-gif05/Leetcode/tree/master/1721-swapping-nodes-in-a-linked-list) |
 | [2058-find-the-minimum-and-maximum-number-of-nodes-between-critical-points](https://github.com/Naitik-gif05/Leetcode/tree/master/2058-find-the-minimum-and-maximum-number-of-nodes-between-critical-points) |
 | [2181-merge-nodes-in-between-zeros](https://github.com/Naitik-gif05/Leetcode/tree/master/2181-merge-nodes-in-between-zeros) |
+| [2816-double-a-number-represented-as-a-linked-list](https://github.com/Naitik-gif05/Leetcode/tree/master/2816-double-a-number-represented-as-a-linked-list) |
 ## Depth-First Search
 |  |
 | ------- |
@@ -73,4 +75,8 @@ DSA and LeetCode solutions in Java
 |  |
 | ------- |
 | [0142-linked-list-cycle-ii](https://github.com/Naitik-gif05/Leetcode/tree/master/0142-linked-list-cycle-ii) |
+## Math
+|  |
+| ------- |
+| [2816-double-a-number-represented-as-a-linked-list](https://github.com/Naitik-gif05/Leetcode/tree/master/2816-double-a-number-represented-as-a-linked-list) |
 <!---LeetCode Topics End-->
