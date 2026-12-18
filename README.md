@@ -81,4 +81,8 @@ DSA and LeetCode solutions in Java
 |  |
 | ------- |
 | [2816-double-a-number-represented-as-a-linked-list](https://github.com/Naitik-gif05/Leetcode/tree/master/2816-double-a-number-represented-as-a-linked-list) |
+## Array
+|  |
+| ------- |
+| [0485-max-consecutive-ones](https://github.com/Naitik-gif05/Leetcode/tree/master/0485-max-consecutive-ones) |
 <!---LeetCode Topics End-->
