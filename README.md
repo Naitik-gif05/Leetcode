@@ -12,6 +12,7 @@ DSA and LeetCode solutions in Java
 | [0142-linked-list-cycle-ii](https://github.com/Naitik-gif05/Leetcode/tree/master/0142-linked-list-cycle-ii) |
 | [0151-reverse-words-in-a-string](https://github.com/Naitik-gif05/Leetcode/tree/master/0151-reverse-words-in-a-string) |
 | [0160-intersection-of-two-linked-lists](https://github.com/Naitik-gif05/Leetcode/tree/master/0160-intersection-of-two-linked-lists) |
+| [0189-rotate-array](https://github.com/Naitik-gif05/Leetcode/tree/master/0189-rotate-array) |
 | [0567-permutation-in-string](https://github.com/Naitik-gif05/Leetcode/tree/master/0567-permutation-in-string) |
 | [1721-swapping-nodes-in-a-linked-list](https://github.com/Naitik-gif05/Leetcode/tree/master/1721-swapping-nodes-in-a-linked-list) |
 ## String
@@ -80,9 +81,11 @@ DSA and LeetCode solutions in Java
 ## Math
 |  |
 | ------- |
+| [0189-rotate-array](https://github.com/Naitik-gif05/Leetcode/tree/master/0189-rotate-array) |
 | [2816-double-a-number-represented-as-a-linked-list](https://github.com/Naitik-gif05/Leetcode/tree/master/2816-double-a-number-represented-as-a-linked-list) |
 ## Array
 |  |
 | ------- |
+| [0189-rotate-array](https://github.com/Naitik-gif05/Leetcode/tree/master/0189-rotate-array) |
 | [0485-max-consecutive-ones](https://github.com/Naitik-gif05/Leetcode/tree/master/0485-max-consecutive-ones) |
 <!---LeetCode Topics End-->
