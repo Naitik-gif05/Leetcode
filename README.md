@@ -13,6 +13,7 @@ DSA and LeetCode solutions in Java
 | [0151-reverse-words-in-a-string](https://github.com/Naitik-gif05/Leetcode/tree/master/0151-reverse-words-in-a-string) |
 | [0160-intersection-of-two-linked-lists](https://github.com/Naitik-gif05/Leetcode/tree/master/0160-intersection-of-two-linked-lists) |
 | [0189-rotate-array](https://github.com/Naitik-gif05/Leetcode/tree/master/0189-rotate-array) |
+| [0283-move-zeroes](https://github.com/Naitik-gif05/Leetcode/tree/master/0283-move-zeroes) |
 | [0567-permutation-in-string](https://github.com/Naitik-gif05/Leetcode/tree/master/0567-permutation-in-string) |
 | [1721-swapping-nodes-in-a-linked-list](https://github.com/Naitik-gif05/Leetcode/tree/master/1721-swapping-nodes-in-a-linked-list) |
 ## String
@@ -89,6 +90,7 @@ DSA and LeetCode solutions in Java
 |  |
 | ------- |
 | [0189-rotate-array](https://github.com/Naitik-gif05/Leetcode/tree/master/0189-rotate-array) |
+| [0283-move-zeroes](https://github.com/Naitik-gif05/Leetcode/tree/master/0283-move-zeroes) |
 | [0485-max-consecutive-ones](https://github.com/Naitik-gif05/Leetcode/tree/master/0485-max-consecutive-ones) |
 ## Bracket Sequences
 |  |
