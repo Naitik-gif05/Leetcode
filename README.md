@@ -7,6 +7,7 @@ DSA and LeetCode solutions in Java
 |  |
 | ------- |
 | [0019-remove-nth-node-from-end-of-list](https://github.com/Naitik-gif05/Leetcode/tree/master/0019-remove-nth-node-from-end-of-list) |
+| [0026-remove-duplicates-from-sorted-array](https://github.com/Naitik-gif05/Leetcode/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0061-rotate-list](https://github.com/Naitik-gif05/Leetcode/tree/master/0061-rotate-list) |
 | [0086-partition-list](https://github.com/Naitik-gif05/Leetcode/tree/master/0086-partition-list) |
 | [0142-linked-list-cycle-ii](https://github.com/Naitik-gif05/Leetcode/tree/master/0142-linked-list-cycle-ii) |
@@ -89,6 +90,7 @@ DSA and LeetCode solutions in Java
 ## Array
 |  |
 | ------- |
+| [0026-remove-duplicates-from-sorted-array](https://github.com/Naitik-gif05/Leetcode/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0189-rotate-array](https://github.com/Naitik-gif05/Leetcode/tree/master/0189-rotate-array) |
 | [0283-move-zeroes](https://github.com/Naitik-gif05/Leetcode/tree/master/0283-move-zeroes) |
 | [0485-max-consecutive-ones](https://github.com/Naitik-gif05/Leetcode/tree/master/0485-max-consecutive-ones) |
