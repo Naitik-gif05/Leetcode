@@ -43,6 +43,7 @@ DSA and LeetCode solutions in Java
 | [0138-copy-list-with-random-pointer](https://github.com/Naitik-gif05/Leetcode/tree/master/0138-copy-list-with-random-pointer) |
 | [0142-linked-list-cycle-ii](https://github.com/Naitik-gif05/Leetcode/tree/master/0142-linked-list-cycle-ii) |
 | [0160-intersection-of-two-linked-lists](https://github.com/Naitik-gif05/Leetcode/tree/master/0160-intersection-of-two-linked-lists) |
+| [0268-missing-number](https://github.com/Naitik-gif05/Leetcode/tree/master/0268-missing-number) |
 | [0567-permutation-in-string](https://github.com/Naitik-gif05/Leetcode/tree/master/0567-permutation-in-string) |
 ## Sliding Window
 |  |
@@ -86,16 +87,30 @@ DSA and LeetCode solutions in Java
 |  |
 | ------- |
 | [0189-rotate-array](https://github.com/Naitik-gif05/Leetcode/tree/master/0189-rotate-array) |
+| [0268-missing-number](https://github.com/Naitik-gif05/Leetcode/tree/master/0268-missing-number) |
 | [2816-double-a-number-represented-as-a-linked-list](https://github.com/Naitik-gif05/Leetcode/tree/master/2816-double-a-number-represented-as-a-linked-list) |
 ## Array
 |  |
 | ------- |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/Naitik-gif05/Leetcode/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0189-rotate-array](https://github.com/Naitik-gif05/Leetcode/tree/master/0189-rotate-array) |
+| [0268-missing-number](https://github.com/Naitik-gif05/Leetcode/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/Naitik-gif05/Leetcode/tree/master/0283-move-zeroes) |
 | [0485-max-consecutive-ones](https://github.com/Naitik-gif05/Leetcode/tree/master/0485-max-consecutive-ones) |
 ## Bracket Sequences
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/Naitik-gif05/Leetcode/tree/master/0020-valid-parentheses) |
+## Binary Search
+|  |
+| ------- |
+| [0268-missing-number](https://github.com/Naitik-gif05/Leetcode/tree/master/0268-missing-number) |
+## Bit Manipulation
+|  |
+| ------- |
+| [0268-missing-number](https://github.com/Naitik-gif05/Leetcode/tree/master/0268-missing-number) |
+## Sorting
+|  |
+| ------- |
+| [0268-missing-number](https://github.com/Naitik-gif05/Leetcode/tree/master/0268-missing-number) |
 <!---LeetCode Topics End-->
