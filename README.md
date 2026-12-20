@@ -23,12 +23,14 @@ DSA and LeetCode solutions in Java
 | [0020-valid-parentheses](https://github.com/Naitik-gif05/Leetcode/tree/master/0020-valid-parentheses) |
 | [0151-reverse-words-in-a-string](https://github.com/Naitik-gif05/Leetcode/tree/master/0151-reverse-words-in-a-string) |
 | [0567-permutation-in-string](https://github.com/Naitik-gif05/Leetcode/tree/master/0567-permutation-in-string) |
+| [1003-check-if-word-is-valid-after-substitutions](https://github.com/Naitik-gif05/Leetcode/tree/master/1003-check-if-word-is-valid-after-substitutions) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/Naitik-gif05/Leetcode/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 | [1910-remove-all-occurrences-of-a-substring](https://github.com/Naitik-gif05/Leetcode/tree/master/1910-remove-all-occurrences-of-a-substring) |
 ## Stack
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/Naitik-gif05/Leetcode/tree/master/0020-valid-parentheses) |
+| [1003-check-if-word-is-valid-after-substitutions](https://github.com/Naitik-gif05/Leetcode/tree/master/1003-check-if-word-is-valid-after-substitutions) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/Naitik-gif05/Leetcode/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 | [1910-remove-all-occurrences-of-a-substring](https://github.com/Naitik-gif05/Leetcode/tree/master/1910-remove-all-occurrences-of-a-substring) |
 | [2816-double-a-number-represented-as-a-linked-list](https://github.com/Naitik-gif05/Leetcode/tree/master/2816-double-a-number-represented-as-a-linked-list) |
