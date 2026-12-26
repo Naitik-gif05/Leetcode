@@ -1,16 +1,34 @@
 class Solution {
     public String removeDuplicates(String s) {
-        StringBuilder ans = new StringBuilder();
+        Deque<Character> st = new ArrayDeque<>();
 
-        for(int i = 0; i<s.length(); i++){
-            char ch = s.charAt(i);
-            if(ans.length()>0 && ans.charAt(ans.length()-1)==ch){
-                ans.deleteCharAt(ans.length()-1);
+        for(char ch: s.toCharArray()){
+            if(!st.isEmpty()){
+                if(st.peek() == ch){
+                    st.pop();
+                    //remove duplicates
+                }
+                else{
+                    st.push(ch);
+                    //not equal
+                }
             }
             else{
-                ans.append(ch);
+                //stack is empty
+                st.push(ch);
             }
-        }return ans.toString();
-        
+        }
+
+        //stack agar empty h toh return empty string as answer or
+        //non empty h toh create a string using stack elements 
+        //and reverse and return it as an answer
+
+        StringBuilder str = new StringBuilder();
+
+        while(!st.isEmpty()){
+            str.append(st.peek());
+            st.pop();
+        }
+        return str.reverse().toString();
     }
 }
