@@ -24,6 +24,7 @@ DSA and LeetCode solutions in Java
 | [0032-longest-valid-parentheses](https://github.com/Naitik-gif05/Leetcode/tree/master/0032-longest-valid-parentheses) |
 | [0071-simplify-path](https://github.com/Naitik-gif05/Leetcode/tree/master/0071-simplify-path) |
 | [0151-reverse-words-in-a-string](https://github.com/Naitik-gif05/Leetcode/tree/master/0151-reverse-words-in-a-string) |
+| [0394-decode-string](https://github.com/Naitik-gif05/Leetcode/tree/master/0394-decode-string) |
 | [0567-permutation-in-string](https://github.com/Naitik-gif05/Leetcode/tree/master/0567-permutation-in-string) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/Naitik-gif05/Leetcode/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [1003-check-if-word-is-valid-after-substitutions](https://github.com/Naitik-gif05/Leetcode/tree/master/1003-check-if-word-is-valid-after-substitutions) |
@@ -35,6 +36,7 @@ DSA and LeetCode solutions in Java
 | [0020-valid-parentheses](https://github.com/Naitik-gif05/Leetcode/tree/master/0020-valid-parentheses) |
 | [0032-longest-valid-parentheses](https://github.com/Naitik-gif05/Leetcode/tree/master/0032-longest-valid-parentheses) |
 | [0071-simplify-path](https://github.com/Naitik-gif05/Leetcode/tree/master/0071-simplify-path) |
+| [0394-decode-string](https://github.com/Naitik-gif05/Leetcode/tree/master/0394-decode-string) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/Naitik-gif05/Leetcode/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [1003-check-if-word-is-valid-after-substitutions](https://github.com/Naitik-gif05/Leetcode/tree/master/1003-check-if-word-is-valid-after-substitutions) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/Naitik-gif05/Leetcode/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
@@ -87,6 +89,7 @@ DSA and LeetCode solutions in Java
 |  |
 | ------- |
 | [0025-reverse-nodes-in-k-group](https://github.com/Naitik-gif05/Leetcode/tree/master/0025-reverse-nodes-in-k-group) |
+| [0394-decode-string](https://github.com/Naitik-gif05/Leetcode/tree/master/0394-decode-string) |
 ## Floyd's Cycle Finding Algorithm
 |  |
 | ------- |
